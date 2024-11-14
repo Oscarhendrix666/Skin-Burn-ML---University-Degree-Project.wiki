@@ -18,4 +18,4 @@ En caso de tener algún conflicto con la instalación podemos proceder con pip:
 
 `pip install labelme`
 
-Necesitamos realizar este procedimiento para poder crear las mascaras de las fotografías, ya clasificas, para poder entrenar el modelo U-Net y segmentar fotografías de quemaduras
+Necesitamos realizar este procedimiento para poder crear las mascaras de las fotografías, ya clasificadas, para poder entrenar el modelo U-Net y segmentar fotografías de quemaduras
