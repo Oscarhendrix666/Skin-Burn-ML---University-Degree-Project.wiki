@@ -27,3 +27,6 @@ Para abrir la aplicación labelme, solo debemos de dirigirnos a anaconda, y abri
  Una vez realizado esto podremos ejecutar labelme desde la pestaña principal:
 
 ![image](https://github.com/user-attachments/assets/024acb5d-de1a-4ee6-a0c4-e891a76c3751)
+
+
+Referencia: Wada, K. (2024). Labelme: Image Polygonal Annotation with Python (Versión más reciente) [Repositorio en GitHub]. GitHub. https://github.com/wkentaro/labelme
